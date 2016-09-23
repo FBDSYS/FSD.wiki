@@ -25,5 +25,7 @@ MDN 互联网专业关键词
 # 第四章 浮动和清除浮动
 ## float浮动
 [课程推荐Flexbox舞娘](http://haoqicat.com/flexbox-dancer)
+## clear清除浮动
+## 清除浮动的实际意义展示
 # 参考
 [好奇猫](http://bianguaishou.com/)
