@@ -28,4 +28,4 @@ MDN 互联网专业关键词
 ## clear清除浮动
 ## 清除浮动的实际意义展示
 # 参考
-[好奇猫](http://bianguaishou.com/)
+[好奇猫 | 视频](http://bianguaishou.com/)
