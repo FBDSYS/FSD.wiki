@@ -13,6 +13,10 @@
 快速创建 advanced-open-file
 
 浏览器 open-in-browsers
+
+代码美化 atom-beautify
+
+拾色器 color-picker
 ## 创造自己的第一个网页
 ### Atom快捷键总结
 快速创建 Ctrl+Alt+O
